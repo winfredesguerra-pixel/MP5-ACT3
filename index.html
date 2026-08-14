@@ -11,7 +11,6 @@
     <button onclick="sortArray()">Sort</button>
     <h2>Original Array:</h2>
     <p id="original"></p>
-
     <h2>Sorted Array:</h2>
     <p id="sorted"></p>
     <script>
@@ -25,7 +24,6 @@
             for (let i = 0; i < numbers.length; i++) {
                 originalOutput += "Index " + i + ": " + numbers[i] + "<br>";
             }
-
             document.getElementById("original").innerHTML = originalOutput;
             for (let i = 0; i < numbers.length - 1; i++) {
                 for (let j = 0; j < numbers.length - 1 - i; j++) {
@@ -36,15 +34,13 @@
                     }
                 }
             }
-
             let sortedOutput = "";
+
             for (let i = 0; i < numbers.length; i++) {
                 sortedOutput += "Index " + i + ": " + numbers[i] + "<br>";
             }
             document.getElementById("sorted").innerHTML = sortedOutput;
         }
-
     </script>
-
 </body>
 </html>
